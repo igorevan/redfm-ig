@@ -70,7 +70,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-br-core-composit
   "name" : "BRCoreComposition",
   "title" : "BR Core Composition",
   "status" : "active",
-  "date" : "2026-11-25T10:23:02-03:00",
+  "date" : "2026-11-30T11:38:07-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
