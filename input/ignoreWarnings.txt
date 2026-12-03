@@ -36,9 +36,10 @@ An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xh
 %etiquetas HTML incorporadas%
 %The page skips a heading level%
 %Note that in a future version of the IG Publisher, the ci-build will refuse to build an IG that has these, whatever you accept here%
+%history.html%
 
 # Erros relacionados a versão do validador da RNDS
 %é inerentemente uma coleção, pelo que a expressão%
 
 # Erros relacionados ao template
-%path-image-source%
+%globals-table.xhtml%

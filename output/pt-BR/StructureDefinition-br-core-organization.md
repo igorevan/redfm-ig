@@ -70,7 +70,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-br-core-organiza
   "name" : "BRCoreOrganization",
   "title" : "BR Core Organization",
   "status" : "active",
-  "date" : "2026-11-30T11:38:07-03:00",
+  "date" : "2026-12-03T14:47:55-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",

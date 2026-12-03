@@ -6,7 +6,7 @@
   "status": "release",
   "sequence": "Releases",
   "desc": "Primeira versão estável (1.0.0) do Guia de Implementação do REDFM.",
-  "changes": "changes.html",
+  "changes": "history.html",
   "first": true,
   "title": "Guia de Implementação do Registro Eletrônico de Dispensação ou Fornecimento de Medicamento (REDFM) da RNDS",
   "registry-description": "Primeira versão do Guia de Implementação do Registro Eletrônico de Dispensação ou Fornecimento de Medicamento (REDFM) da RNDS",
