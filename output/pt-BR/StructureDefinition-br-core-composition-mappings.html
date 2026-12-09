@@ -27,6 +27,7 @@
   	<!-- Placeholder for child template CSS declarations -->
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -42,7 +43,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -158,6 +159,10 @@
         <a href="suporte.html">Suporte da RNDS</a>
       </li>
     </ul>
+  </li>
+
+  <li>
+    <a href="https://fhir.saude.gov.br/">IG Base da RNDS</a>
   </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
@@ -275,7 +280,7 @@
           
 
             a partir de 
-2026-12-07
+2026-12-09
 
           
         
@@ -298,8 +303,8 @@
 <h3>Mappings to other Structures</h3>
 <p>No Mappings Found</p>
 <h3>Other Mappings</h3>
-<div><fieldset style="border: none; padding: 0; margin: 0 0 4px 0; font-size: 11px; font-family: verdana" id="ctbr-core-compositionMo"><legend style="float: left; padding: 0 6px 0 0; font-weight: bold">Show Mappings:</legend><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-workflow"/> Workflow Pattern</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-rim"/> RIM Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-cda"/> CDA (R2)</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-fhirdocumentreference"/> FHIR DocumentReference</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-w5"/> FiveWs Pattern Mapping</label></fieldset>
-<table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="br-core-compositionMo" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="O nome lógico do elemento">Nome</a></th><th scope="col" style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/workflow-module.html" title="Workflow Pattern">Workflow Pattern</a><a name="workflow"> </a></th><th scope="col" style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=186" title="RIM Mapping">RIM Mapping</a><a name="rim"> </a></th><th scope="col" style="" data-col="map-cda" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=7" title="CDA (R2)">CDA (R2)</a><a name="cda"> </a></th><th scope="col" style="" data-col="map-fhirdocumentreference" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/documentreference.html" title="FHIR DocumentReference">FHIR DocumentReference</a><a name="fhirdocumentreference"> </a></th><th scope="col" style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/fivews.html" title="FiveWs Pattern Mapping">FiveWs Pattern Mapping</a><a name="w5"> </a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a></span></th></tr>
+<div><fieldset data-fhir-ht-col-toggles="true" style="border: none; padding: 0; margin: 0 0 4px 0; font-size: 11px; font-family: verdana" id="ctbr-core-compositionMo"><legend style="float: left; padding: 0 6px 0 0; font-weight: bold">Show Mappings:</legend><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-workflow"/> Workflow Pattern</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-rim"/> RIM Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-cda"/> CDA (R2)</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-fhirdocumentreference"/> FHIR DocumentReference</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-w5"/> FiveWs Pattern Mapping</label></fieldset>
+<table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="br-core-compositionMo" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="O nome lógico do elemento">Nome</a></th><th scope="col" style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/workflow-module.html" title="Workflow Pattern">Workflow Pattern</a><a name="workflow"> </a></th><th scope="col" style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=186" title="RIM Mapping">RIM Mapping</a><a name="rim"> </a></th><th scope="col" style="" data-col="map-cda" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=7" title="CDA (R2)">CDA (R2)</a><a name="cda"> </a></th><th scope="col" style="" data-col="map-fhirdocumentreference" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/documentreference.html" title="FHIR DocumentReference">FHIR DocumentReference</a><a name="fhirdocumentreference"> </a></th><th scope="col" style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/fivews.html" title="FiveWs Pattern Mapping">FiveWs Pattern Mapping</a><a name="w5"> </a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
 <tr fhir="generated-heirarchy" id="o-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Recursos" class="hierarchy"/> <a href="StructureDefinition-br-core-composition-definitions.html#Composition" title="A set of healthcare-related information that is assembled together into a single logical package that provides a single coherent statement of meaning, establishes its own context and that has clinical attestation with regard to who is making the statement. A Composition defines the structure and narrative content necessary for a document. However, a Composition alone does not constitute a document. Rather, the Composition must be the first entry in a Bundle where Bundle.type=document, and any other resources referenced from Composition must be included as subsequent entries in the Bundle (for example Patient, Practitioner, Encounter, etc.).">Composition</a><a name="o-Composition"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>Event</div></td>
@@ -421,7 +426,7 @@
 <div>DocumentReference.status</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>FiveWs.status</div></td></tr>
-<tr fhir="generated-heirarchy" id="o-ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.type" title="Tipo da Composition (fixo em 'Sumário Internacional do Paciente)">type</a><a name="o-Composition.type"> </a></td>
+<tr fhir="generated-heirarchy" id="o-ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.type" title="Tipo da Composition (fixo em 'Sumário Internacional do Paciente)">type</a><a name="o-Composition.type"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>Event.code</div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -454,7 +459,7 @@
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-akc" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / type / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.type.coding" title="Código definido por uma terminologia">coding</a><a name="o-Composition.type.coding"> </a></td>
+<tr fhir="generated-heirarchy" id="o-akc" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / type / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.type.coding" title="Código definido por uma terminologia">coding</a><a name="o-Composition.type.coding"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -564,7 +569,7 @@
 <div>DocumenttReference.category</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>FiveWs.class</div></td></tr>
-<tr fhir="generated-heirarchy" id="o-am" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Referência a outro recurso" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.subject" title="Sobre quem e/ou sobre o que é a Composition">subject</a><a name="o-Composition.subject"> </a></td>
+<tr fhir="generated-heirarchy" id="o-am" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Referência a outro recurso" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.subject" title="Sobre quem e/ou sobre o que é a Composition">subject</a><a name="o-Composition.subject"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -696,7 +701,7 @@
 <div>DocumentReference.securityLabel</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-as" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.attester" title="Responsável por atestar a acurácia da Composition">attester</a><a name="o-Composition.attester"> </a></td>
+<tr fhir="generated-heirarchy" id="o-as" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.attester" title="Responsável por atestar a acurácia da Composition">attester</a><a name="o-Composition.attester"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -784,7 +789,7 @@
 <div>DocumentReference.custodian</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-au" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.relatesTo" title="Relações que esta composição tem com outras composições ou recursos.">relatesTo</a><a name="o-Composition.relatesTo"> </a></td>
+<tr fhir="generated-heirarchy" id="o-au" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.relatesTo" title="Relações que esta composição tem com outras composições ou recursos.">relatesTo</a><a name="o-Composition.relatesTo"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -839,7 +844,7 @@
 <div>DocumentReference.relatesTo.code</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-aue" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck103.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Definição de fatia" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / relatesTo / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.relatesTo.target[x]" title="Relacionamento alvo" class="xhtPieceItalic">Fatias para target[x]</a><a name="o-Composition.relatesTo.target_x_"> </a></td>
+<tr fhir="generated-heirarchy" id="o-aue" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck103.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Definição de fatia" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / relatesTo / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.relatesTo.target[x]" title="Relacionamento alvo" class="xhtPieceItalic">Fatias para target[x]</a><a name="o-Composition.relatesTo.target_x_"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><span class="xhtPieceItalic"></span>
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><span class="xhtPieceItalic"></span>
@@ -861,7 +866,7 @@
 <div>DocumentReference.relatesTo.target</div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-av" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.event" title="O serviço especializado  como uma colonoscopia ou uma apendicectomia, sendo documentado.">event</a><a name="o-Composition.event"> </a></td>
+<tr fhir="generated-heirarchy" id="o-av" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.event" title="O serviço especializado  como uma colonoscopia ou uma apendicectomia, sendo documentado.">event</a><a name="o-Composition.event"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -938,7 +943,7 @@
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-aw" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.section" title="A secção inicial da composition a partir da qual as demais seções são definidas">section</a><a name="o-Composition.section"> </a></td>
+<tr fhir="generated-heirarchy" id="o-aw" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">Composition / </span><a href="StructureDefinition-br-core-composition-definitions.html#Composition.section" title="A secção inicial da composition a partir da qual as demais seções são definidas">section</a><a name="o-Composition.section"> </a></td>
 <td style="" data-col="map-workflow" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -1092,25 +1097,7 @@
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="6" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legenda para este formato"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentação para este formato</a></td></tr></table><script type="text/javascript">  // 7e6d874b-58d0-46cc-8351-55b1d000009d
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctbr-core-compositionMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
-</script></div>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="6" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legenda para este formato"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentação para este formato</a></td></tr></table></div>
 
   <!-- insert notes if present -->
   
@@ -1167,8 +1154,8 @@ document.querySelectorAll('#ctbr-core-compositionMo input[data-col-toggle]').for
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.redfm.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-12-07 14:22:00 -0300">
-    2026-12-07
+  <span title="2026-12-09 16:00:00 -0300">
+    2026-12-09
   </span>
 
           <br/>

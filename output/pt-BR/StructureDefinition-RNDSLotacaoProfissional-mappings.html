@@ -27,6 +27,7 @@
   	<!-- Placeholder for child template CSS declarations -->
 
     <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
     <script type="text/javascript" src="assets/js/direction-management.js"> </script>
 
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
@@ -42,7 +43,7 @@
     <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
     <link rel="shortcut icon" href="assets/ico/favicon.png"/>
   </head>
-  <body onload="document.body.style.opacity='1'">
+  <body>
 
 	  <script type="text/javascript" src="assets/js/prism.js"></script>
 	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
@@ -158,6 +159,10 @@
         <a href="suporte.html">Suporte da RNDS</a>
       </li>
     </ul>
+  </li>
+
+  <li>
+    <a href="https://fhir.saude.gov.br/">IG Base da RNDS</a>
   </li>
 </ul>
             </div>  <!-- /.nav-collapse -->
@@ -298,8 +303,8 @@
 <h3>Mappings to other Structures</h3>
 <p>No Mappings Found</p>
 <h3>Other Mappings</h3>
-<div><fieldset style="border: none; padding: 0; margin: 0 0 4px 0; font-size: 11px; font-family: verdana" id="ctRNDSLotacaoProfissionalMo"><legend style="float: left; padding: 0 6px 0 0; font-weight: bold">Show Mappings:</legend><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-v2"/> HL7 v2 Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-rim"/> RIM Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-servd"/> ServD</label><label style="margin-right: 12px; white-space: nowrap"><input onClick="htColToggle(this)" checked="checked" type="checkbox" data-col-toggle="map-w5"/> FiveWs Pattern Mapping</label></fieldset>
-<table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="RNDSLotacaoProfissionalMo" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="O nome lógico do elemento">Nome</a></th><th scope="col" style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" title="HL7 v2 Mapping">HL7 v2 Mapping</a><a name="v2"> </a></th><th scope="col" style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=186" title="RIM Mapping">RIM Mapping</a><a name="rim"> </a></th><th scope="col" style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.omg.org/spec/ServD/1.0/" title="ServD">ServD</a><a name="servd"> </a></th><th scope="col" style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/fivews.html" title="FiveWs Pattern Mapping">FiveWs Pattern Mapping</a><a name="w5"> </a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" onLoad="fhirTableInit(this)" style="background-color: inherit"/></a></span></th></tr>
+<div><fieldset data-fhir-ht-col-toggles="true" style="border: none; padding: 0; margin: 0 0 4px 0; font-size: 11px; font-family: verdana" id="ctRNDSLotacaoProfissionalMo"><legend style="float: left; padding: 0 6px 0 0; font-weight: bold">Show Mappings:</legend><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-v2"/> HL7 v2 Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-rim"/> RIM Mapping</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-servd"/> ServD</label><label style="margin-right: 12px; white-space: nowrap"><input data-fhir-action="ht-col-toggle" checked="checked" type="checkbox" data-col-toggle="map-w5"/> FiveWs Pattern Mapping</label></fieldset>
+<table border="0" fhir="generated-heirarchy" cellpadding="0" cellspacing="0" id="RNDSLotacaoProfissionalMo" class="xhtTableBorder0" data-fhir="generated-heirarchy"><tr fhir="generated-heirarchy" class="xhtRowBorder1" data-fhir="generated-heirarchy"><th scope="col" style="" class="hierarchy xhtCellBorder0"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="O nome lógico do elemento">Nome</a></th><th scope="col" style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" title="HL7 v2 Mapping">HL7 v2 Mapping</a><a name="v2"> </a></th><th scope="col" style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.hl7.org/implement/standards/product_brief.cfm?product_id=186" title="RIM Mapping">RIM Mapping</a><a name="rim"> </a></th><th scope="col" style="" data-col="map-servd" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://www.omg.org/spec/ServD/1.0/" title="ServD">ServD</a><a name="servd"> </a></th><th scope="col" style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine"><a href="http://hl7.org/fhir/fivews.html" title="FiveWs Pattern Mapping">FiveWs Pattern Mapping</a><a name="w5"> </a><span style="float: right"><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit" data-fhir-table-init="true"/></a></span></th></tr>
 <tr fhir="generated-heirarchy" id="o-a" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_resource.png" alt="" style="background-color: white; background-color: inherit" title="Recursos" class="hierarchy"/> <a href="StructureDefinition-RNDSLotacaoProfissional-definitions.html#PractitionerRole" title="A specific set of Roles/Locations/specialties/services that a practitioner may perform at an organization for a period of time.">PractitionerRole</a><a name="o-PractitionerRole"> </a></td>
 <td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>PRD (as one example)</div></td>
@@ -426,7 +431,7 @@
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-an" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-RNDSLotacaoProfissional-definitions.html#PractitionerRole.code" title="Roles which this practitioner is authorized to perform for the organization.">code</a><a name="o-PractitionerRole.code"> </a></td>
+<tr fhir="generated-heirarchy" id="o-an" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-RNDSLotacaoProfissional-definitions.html#PractitionerRole.code" title="Roles which this practitioner is authorized to perform for the organization.">code</a><a name="o-PractitionerRole.code"> </a></td>
 <td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>PRD-1 / STF-18  / PRA-3  / PRT-4  / ROL-3 / ORC-12 / OBR-16 / PV1-7 / PV1-8 / PV1-9 / PV1-17</div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -453,7 +458,7 @@
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-anc" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / </span><a href="StructureDefinition-RNDSLotacaoProfissional-definitions.html#PractitionerRole.code.coding" title="A reference to a code defined by a terminology system.">coding</a><a name="o-PractitionerRole.code.coding"> </a></td>
+<tr fhir="generated-heirarchy" id="o-anc" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck111.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / code / </span><a href="StructureDefinition-RNDSLotacaoProfissional-definitions.html#PractitionerRole.code.coding" title="A reference to a code defined by a terminology system.">coding</a><a name="o-PractitionerRole.code.coding"> </a></td>
 <td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div>C*E.1-8, C*E.10-22</div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -570,7 +575,7 @@
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-as" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-RNDSLotacaoProfissional-definitions.html#PractitionerRole.availableTime" title="A collection of times the practitioner is available or performing this role at the location and/or healthcareservice.">availableTime</a><a name="o-PractitionerRole.availableTime"> </a></td>
+<tr fhir="generated-heirarchy" id="o-as" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-RNDSLotacaoProfissional-definitions.html#PractitionerRole.availableTime" title="A collection of times the practitioner is available or performing this role at the location and/or healthcareservice.">availableTime</a><a name="o-PractitionerRole.availableTime"> </a></td>
 <td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -644,7 +649,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" id="o-at" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-RNDSLotacaoProfissional-definitions.html#PractitionerRole.notAvailable" title="The practitioner is not available or performing this role during this period of time due to the provided reason.">notAvailable</a><a name="o-PractitionerRole.notAvailable"> </a></td>
+<tr fhir="generated-heirarchy" id="o-at" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck11.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img data-fhir-action="ht-row" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Tipo de dados" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">PractitionerRole / </span><a href="StructureDefinition-RNDSLotacaoProfissional-definitions.html#PractitionerRole.notAvailable" title="The practitioner is not available or performing this role during this period of time due to the provided reason.">notAvailable</a><a name="o-PractitionerRole.notAvailable"> </a></td>
 <td style="" data-col="map-v2" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td>
 <td style="" data-col="map-rim" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
@@ -718,25 +723,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <div></div></td>
 <td style="" data-col="map-w5" class="hierarchy xhtCellBorder0 xhtCellLeftLine">
 <div></div></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legenda para este formato"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentação para este formato</a></td></tr></table><script type="text/javascript">  // 7e6d874b-58d0-46cc-8351-55b1d000009d
-if (typeof htColToggle === 'undefined') {
-  window.htColApply = function(k, show) {
-    document.querySelectorAll('[data-col="'+k+'"]').forEach(function(c) { c.style.display = show ? '' : 'none'; });
-    document.querySelectorAll('input[data-col-toggle="'+k+'"]').forEach(function(c) { c.checked = show; });
-  };
-  window.htColToggle = function(cb) {
-    var k = cb.getAttribute('data-col-toggle');
-    try { if (cb.checked) { localStorage.removeItem('ht-col-'+k); } else { localStorage.setItem('ht-col-'+k, 'false'); } } catch (e) { }
-    htColApply(k, cb.checked);
-  };
-}
-document.querySelectorAll('#ctRNDSLotacaoProfissionalMo input[data-col-toggle]').forEach(function(cb) {
-  var k = cb.getAttribute('data-col-toggle');
-  var s = null;
-  try { s = localStorage.getItem('ht-col-'+k); } catch (e) { }
-  if (s === 'false') { htColApply(k, false); }
-});
-</script></div>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legenda para este formato"><img src="http://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentação para este formato</a></td></tr></table></div>
 
   <!-- insert notes if present -->
   
@@ -793,8 +780,8 @@ document.querySelectorAll('#ctRNDSLotacaoProfissionalMo input[data-col-toggle]')
           IG © 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="http://www.saude.gov.br">Ministério da Saúde do Brasil</a>.  
           Pacote br.gov.saude.redfm.fhir#1.0.0 baseado em <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
           Gerado 
-  <span title="2026-12-07 14:22:00 -0300">
-    2026-12-07
+  <span title="2026-12-09 16:00:00 -0300">
+    2026-12-09
   </span>
 
           <br/>
