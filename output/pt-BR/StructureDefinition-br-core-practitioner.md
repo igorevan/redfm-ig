@@ -70,7 +70,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-br-core-practiti
   "name" : "BRCorePractitioner",
   "title" : "BR Core Practitioner",
   "status" : "active",
-  "date" : "2026-12-09T16:00:33-03:00",
+  "date" : "2026-12-11T09:56:21-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",
