@@ -65,7 +65,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-br-core-relatedp
   "version" : "1.0.0",
   "name" : "BRCoreRelatedPerson",
   "status" : "active",
-  "date" : "2026-12-11T09:56:21-03:00",
+  "date" : "2026-12-14T10:32:11-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",

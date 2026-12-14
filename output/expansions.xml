@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="67efa904-7a55-4586-b6f1-c5fcfd5479f3"/>
+  <id value="cacc8243-0d98-4af9-afab-ccbd590a2c33"/>
   <meta>
-    <lastUpdated value="2026-12-11T09:56:21.465-03:00"/>
+    <lastUpdated value="2026-12-14T10:32:11.160-03:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -630,8 +630,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:bb3c748b-e196-46cd-b9e0-252235fc2699"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:2c559b62-2c4d-4f39-97f2-f7a3373e68d6"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="27"/>
           <offset value="0"/>
           <parameter>
@@ -1417,8 +1417,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:bb3c748b-e196-46cd-b9e0-252235fc2699"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:2c559b62-2c4d-4f39-97f2-f7a3373e68d6"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="27"/>
           <offset value="0"/>
           <parameter>
@@ -2204,8 +2204,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:15bb6dd6-80ae-4fba-bc89-040229e27bd1"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:88dec116-b2d8-40c7-baac-241af5e289a1"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="27"/>
           <offset value="0"/>
           <parameter>
@@ -2991,8 +2991,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:15bb6dd6-80ae-4fba-bc89-040229e27bd1"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:88dec116-b2d8-40c7-baac-241af5e289a1"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="27"/>
           <offset value="0"/>
           <parameter>
@@ -3778,8 +3778,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9d762081-e819-4a9e-a25a-d1d0ef275f01"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:f3909bb7-4703-45a7-9baa-3488a3bdd9ba"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="27"/>
           <offset value="0"/>
           <parameter>
@@ -4565,8 +4565,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:9d762081-e819-4a9e-a25a-d1d0ef275f01"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:f3909bb7-4703-45a7-9baa-3488a3bdd9ba"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="27"/>
           <offset value="0"/>
           <parameter>
@@ -5352,8 +5352,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c5290800-e5e1-4c2b-b5d2-2eab78acb237"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:cf9912b2-5df6-4283-abac-2977178173b6"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="27"/>
           <offset value="0"/>
           <parameter>
@@ -6139,8 +6139,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:c5290800-e5e1-4c2b-b5d2-2eab78acb237"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:cf9912b2-5df6-4283-abac-2977178173b6"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="27"/>
           <offset value="0"/>
           <parameter>
@@ -6402,8 +6402,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:27e4856e-1a88-4a98-a6f7-1dd0ef914a2e"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:276c313c-8aa2-44a9-ad8e-a48e3bca0c91"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -6540,8 +6540,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:27e4856e-1a88-4a98-a6f7-1dd0ef914a2e"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:276c313c-8aa2-44a9-ad8e-a48e3bca0c91"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="2"/>
           <offset value="0"/>
           <parameter>
@@ -6717,8 +6717,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:1fab1077-ecfb-4a61-a893-049412990621"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:8aac524c-a9e4-4d8d-a46b-92dbdfbfda29"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -6908,8 +6908,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:1fab1077-ecfb-4a61-a893-049412990621"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:8aac524c-a9e4-4d8d-a46b-92dbdfbfda29"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -7141,8 +7141,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:372987eb-cda4-4537-9192-b776e587e40e"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:df59a4bd-0e28-476e-bd49-3428e8f1e67e"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -7380,8 +7380,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:372987eb-cda4-4537-9192-b776e587e40e"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:df59a4bd-0e28-476e-bd49-3428e8f1e67e"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -7613,8 +7613,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:a5686b0a-4378-491e-b539-c22b6a0a47c2"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:66762821-e913-4f59-b583-cec9a7f2bc81"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -7846,8 +7846,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:a5686b0a-4378-491e-b539-c22b6a0a47c2"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:66762821-e913-4f59-b583-cec9a7f2bc81"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -27956,8 +27956,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:7bc0003f-ad97-4827-b9aa-c730422cf67b"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:f81247c3-66d0-4322-8ff3-92f7e47f0c41"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="2714"/>
           <offset value="0"/>
           <parameter>
@@ -53036,8 +53036,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:7bc0003f-ad97-4827-b9aa-c730422cf67b"/>
-          <timestamp value="2026-12-11T09:58:35-03:00"/>
+          <identifier value="urn:uuid:f81247c3-66d0-4322-8ff3-92f7e47f0c41"/>
+          <timestamp value="2026-12-14T10:34:28-03:00"/>
           <total value="2714"/>
           <offset value="0"/>
           <parameter>
@@ -59423,8 +59423,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:867cf6ab-ea0f-446c-8a6c-4cdfa11317de"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:31808401-25ed-4a37-b607-15c43e7f7864"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="62"/>
           <offset value="0"/>
           <parameter>
@@ -61120,8 +61120,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:867cf6ab-ea0f-446c-8a6c-4cdfa11317de"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:31808401-25ed-4a37-b607-15c43e7f7864"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="62"/>
           <offset value="0"/>
           <parameter>
@@ -81521,8 +81521,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:14b0e9bf-0292-4b40-b012-0fd73f0e76f9"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:2b05c4e6-613f-4d9e-b81d-1c57601c3321"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="14926"/>
           <offset value="0"/>
           <parameter>
@@ -106616,8 +106616,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:14b0e9bf-0292-4b40-b012-0fd73f0e76f9"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:2b05c4e6-613f-4d9e-b81d-1c57601c3321"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="14926"/>
           <offset value="0"/>
           <parameter>
@@ -111766,8 +111766,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:46d18ffe-26fb-42e2-a5c2-aa6913331496"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:b6794cea-1615-4736-9c59-adac5c1266e8"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -111927,8 +111927,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:46d18ffe-26fb-42e2-a5c2-aa6913331496"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:b6794cea-1615-4736-9c59-adac5c1266e8"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -132051,8 +132051,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:242be6db-4aa2-4a54-a363-12aa0c18b386"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:02fe0a65-539e-4d7e-826b-80923ee868bd"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="85931"/>
           <offset value="0"/>
           <parameter>
@@ -157176,8 +157176,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:242be6db-4aa2-4a54-a363-12aa0c18b386"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:02fe0a65-539e-4d7e-826b-80923ee868bd"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="85931"/>
           <offset value="0"/>
           <parameter>
@@ -162354,8 +162354,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:73e1062a-3c86-48ee-bf37-d6630d81d8a4"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:7e46807b-3a7c-48fb-8562-cc9056e3a286"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -162536,8 +162536,8 @@
           </coding>
         </jurisdiction>
         <expansion>
-          <identifier value="urn:uuid:73e1062a-3c86-48ee-bf37-d6630d81d8a4"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:7e46807b-3a7c-48fb-8562-cc9056e3a286"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>
@@ -162870,8 +162870,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:0216d5a2-5f0c-4f9d-91ad-c6981b0eb332"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:9c734bd1-a86d-427e-bcdc-c650ee07d79f"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -163239,8 +163239,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:0216d5a2-5f0c-4f9d-91ad-c6981b0eb332"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:9c734bd1-a86d-427e-bcdc-c650ee07d79f"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="11"/>
           <offset value="0"/>
           <parameter>
@@ -164894,8 +164894,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:da288a34-878f-4d96-8af3-c6d67c0546e7"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:3adf8af1-828d-460e-9391-b40dc3405329"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="76"/>
           <offset value="0"/>
           <parameter>
@@ -166874,8 +166874,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:da288a34-878f-4d96-8af3-c6d67c0546e7"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:3adf8af1-828d-460e-9391-b40dc3405329"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="76"/>
           <offset value="0"/>
           <parameter>
@@ -168734,8 +168734,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:bdb95d2f-f3af-4d46-8b0a-de9022804887"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:084e6f0f-adbc-4d98-a33f-b8b444ebea11"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="70"/>
           <offset value="0"/>
           <parameter>
@@ -170564,8 +170564,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:bdb95d2f-f3af-4d46-8b0a-de9022804887"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:084e6f0f-adbc-4d98-a33f-b8b444ebea11"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="70"/>
           <offset value="0"/>
           <parameter>
@@ -187648,8 +187648,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:606905a5-9ec9-42d0-8a79-fa304403ae19"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:76d9900b-eea2-4ec7-9341-0ce7b918e218"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="916"/>
           <offset value="0"/>
           <parameter>
@@ -208126,8 +208126,8 @@
         </jurisdiction>
         <immutable value="false"/>
         <expansion>
-          <identifier value="urn:uuid:606905a5-9ec9-42d0-8a79-fa304403ae19"/>
-          <timestamp value="2026-12-11T09:58:36-03:00"/>
+          <identifier value="urn:uuid:76d9900b-eea2-4ec7-9341-0ce7b918e218"/>
+          <timestamp value="2026-12-14T10:34:29-03:00"/>
           <total value="916"/>
           <offset value="0"/>
           <parameter>
