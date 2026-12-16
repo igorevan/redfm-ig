@@ -81,8 +81,8 @@
     "sources" : ["2.16.840.1.113883.3.88.12.80.46"],
     "uses" : {
     },
-    "StructureDefinition-RNDSRegistroEletronicoDispensacaoFornecimentoMedicamentos.html" : "Registro Eletrônico de Dispensação ou Fornecimento de Medicamentos - REDFM",
-    "StructureDefinition-br-core-composition.html" : "BR Core Composition"
+    "StructureDefinition-br-core-composition.html" : "BR Core Composition",
+    "StructureDefinition-RNDSRegistroEletronicoDispensacaoFornecimentoMedicamentos.html" : "Registro Eletrônico de Dispensação ou Fornecimento de Medicamentos - REDFM"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/document-relationship-type",
@@ -227,8 +227,8 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRCBO"],
     "uses" : {
     },
-    "StructureDefinition-br-core-practitionerrole.html" : "BR Core PractitionerRole",
     "StructureDefinition-br-core-practitioner.html" : "BR Core Practitioner",
+    "StructureDefinition-br-core-practitionerrole.html" : "BR Core PractitionerRole",
     "StructureDefinition-RNDSLotacaoProfissional.html" : "RNDSLotacaoProfissional"
   },
   {
@@ -242,8 +242,8 @@
     "http://www.saude.gov.br/fhir/r4/CodeSystem/BRCIAP2"],
     "uses" : {
     },
-    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico",
-    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS"
+    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS",
+    "StructureDefinition-BRProblemaDiagnostico.html" : "ProblemaDiagnóstico"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRSexo-1.0",
@@ -307,9 +307,9 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRUnidadeMedida"],
     "uses" : {
     },
-    "StructureDefinition-RNDSMedicamento.html" : "Medicamento",
+    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS",
     "StructureDefinition-RNDSDispensacaoMedicamento.html" : "Dispensação ou Fornecimento de Medicamento",
-    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS"
+    "StructureDefinition-RNDSMedicamento.html" : "Medicamento"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/BRViaAdministracao-1.0",
@@ -321,8 +321,8 @@
     "systems" : ["http://www.saude.gov.br/fhir/r4/CodeSystem/BRViaAdministracao"],
     "uses" : {
     },
-    "StructureDefinition-RNDSDispensacaoMedicamento.html" : "Dispensação ou Fornecimento de Medicamento",
-    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS"
+    "StructureDefinition-RNDSPrescricaoMedicamento.html" : "Prescrição de Medicamento - RNDS",
+    "StructureDefinition-RNDSDispensacaoMedicamento.html" : "Dispensação ou Fornecimento de Medicamento"
   },
   {
     "url" : "http://www.saude.gov.br/fhir/r4/ValueSet/RNDSUnidadeMedida",

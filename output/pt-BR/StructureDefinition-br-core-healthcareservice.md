@@ -66,7 +66,7 @@ Outras representações do perfil: [CSV](../StructureDefinition-br-core-healthca
   "name" : "BRCoreHealthcareService",
   "title" : "br-core-healthcareservice",
   "status" : "active",
-  "date" : "2026-12-14T10:32:11-03:00",
+  "date" : "2026-12-16T11:19:20-03:00",
   "publisher" : "Ministério da Saúde do Brasil",
   "contact" : [{
     "name" : "Ministério da Saúde do Brasil",

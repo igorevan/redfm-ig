@@ -1,8 +1,8 @@
 {
   "resourceType" : "Bundle",
-  "id" : "cacc8243-0d98-4af9-afab-ccbd590a2c33",
+  "id" : "1ca0c8e1-f8c3-497e-8b35-c5409aab5a04",
   "meta" : {
-    "lastUpdated" : "2026-12-14T10:32:11.160-03:00"
+    "lastUpdated" : "2026-12-16T11:19:20.222-03:00"
   },
   "type" : "collection",
   "entry" : [{
@@ -31,8 +31,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:2c559b62-2c4d-4f39-97f2-f7a3373e68d6",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:f7e461b8-f0a2-4498-afdd-d02275fd8e99",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -219,8 +219,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:2c559b62-2c4d-4f39-97f2-f7a3373e68d6",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:f7e461b8-f0a2-4498-afdd-d02275fd8e99",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -407,8 +407,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:88dec116-b2d8-40c7-baac-241af5e289a1",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:3a433e52-209f-4bf6-8f0d-2bf47300f6ae",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -595,8 +595,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:88dec116-b2d8-40c7-baac-241af5e289a1",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:3a433e52-209f-4bf6-8f0d-2bf47300f6ae",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -783,8 +783,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:f3909bb7-4703-45a7-9baa-3488a3bdd9ba",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:e05285ff-6608-4396-ab9b-ba66885cef9b",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -971,8 +971,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:f3909bb7-4703-45a7-9baa-3488a3bdd9ba",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:e05285ff-6608-4396-ab9b-ba66885cef9b",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -1159,8 +1159,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:cf9912b2-5df6-4283-abac-2977178173b6",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:b1d77657-75ea-4660-8e7d-67e081bd6d5d",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -1347,8 +1347,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:cf9912b2-5df6-4283-abac-2977178173b6",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:b1d77657-75ea-4660-8e7d-67e081bd6d5d",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 27,
         "offset" : 0,
         "parameter" : [{
@@ -1536,8 +1536,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:276c313c-8aa2-44a9-ad8e-a48e3bca0c91",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:62990dce-966d-4ac9-85ba-1a6b67de9bf5",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -1600,8 +1600,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:276c313c-8aa2-44a9-ad8e-a48e3bca0c91",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:62990dce-966d-4ac9-85ba-1a6b67de9bf5",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 2,
         "offset" : 0,
         "parameter" : [{
@@ -1661,8 +1661,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8aac524c-a9e4-4d8d-a46b-92dbdfbfda29",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:27753bcf-ffce-4027-b1f9-e2b647e53f19",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -1736,8 +1736,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:8aac524c-a9e4-4d8d-a46b-92dbdfbfda29",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:27753bcf-ffce-4027-b1f9-e2b647e53f19",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -1811,8 +1811,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:df59a4bd-0e28-476e-bd49-3428e8f1e67e",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:c62476ff-feaf-4384-9f7b-5bcef7c10c64",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -1892,8 +1892,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:df59a4bd-0e28-476e-bd49-3428e8f1e67e",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:c62476ff-feaf-4384-9f7b-5bcef7c10c64",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -1976,8 +1976,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:66762821-e913-4f59-b583-cec9a7f2bc81",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:ad70cc17-5b92-4e05-a6c8-0d7db833c08f",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -2060,8 +2060,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:66762821-e913-4f59-b583-cec9a7f2bc81",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:ad70cc17-5b92-4e05-a6c8-0d7db833c08f",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 6,
         "offset" : 0,
         "parameter" : [{
@@ -2141,8 +2141,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f81247c3-66d0-4322-8ff3-92f7e47f0c41",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:2893becc-e7fa-4959-8091-a62776725865",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 2714,
         "offset" : 0,
         "parameter" : [{
@@ -7192,8 +7192,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:f81247c3-66d0-4322-8ff3-92f7e47f0c41",
-        "timestamp" : "2026-12-14T10:34:28-03:00",
+        "identifier" : "urn:uuid:2893becc-e7fa-4959-8091-a62776725865",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 2714,
         "offset" : 0,
         "parameter" : [{
@@ -12245,8 +12245,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:31808401-25ed-4a37-b607-15c43e7f7864",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:9353f839-ce90-4e1c-884f-1f29d4ebbc7c",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 62,
         "offset" : 0,
         "parameter" : [{
@@ -12608,8 +12608,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:31808401-25ed-4a37-b607-15c43e7f7864",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:9353f839-ce90-4e1c-884f-1f29d4ebbc7c",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 62,
         "offset" : 0,
         "parameter" : [{
@@ -12969,8 +12969,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:2b05c4e6-613f-4d9e-b81d-1c57601c3321",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:a3a84175-1daf-4832-b8e4-54cd3f7c65a3",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 14926,
         "offset" : 0,
         "parameter" : [{
@@ -18024,8 +18024,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:2b05c4e6-613f-4d9e-b81d-1c57601c3321",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:a3a84175-1daf-4832-b8e4-54cd3f7c65a3",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 14926,
         "offset" : 0,
         "parameter" : [{
@@ -23079,8 +23079,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b6794cea-1615-4736-9c59-adac5c1266e8",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:804074fa-9bb8-4643-b3e0-b37d01e9a21f",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -23145,8 +23145,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:b6794cea-1615-4736-9c59-adac5c1266e8",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:804074fa-9bb8-4643-b3e0-b37d01e9a21f",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 3,
         "offset" : 0,
         "parameter" : [{
@@ -23211,8 +23211,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:02fe0a65-539e-4d7e-826b-80923ee868bd",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:89b0fbbe-b12a-4e4f-81b8-c2599c647c5a",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 85931,
         "offset" : 0,
         "parameter" : [{
@@ -28278,8 +28278,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:02fe0a65-539e-4d7e-826b-80923ee868bd",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:89b0fbbe-b12a-4e4f-81b8-c2599c647c5a",
+        "timestamp" : "2026-12-16T11:21:10-03:00",
         "total" : 85931,
         "offset" : 0,
         "parameter" : [{
@@ -33347,8 +33347,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:7e46807b-3a7c-48fb-8562-cc9056e3a286",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:9d4bca59-7506-4881-b84e-0b805273f77f",
+        "timestamp" : "2026-12-16T11:21:11-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -33420,8 +33420,8 @@
         }]
       }],
       "expansion" : {
-        "identifier" : "urn:uuid:7e46807b-3a7c-48fb-8562-cc9056e3a286",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:9d4bca59-7506-4881-b84e-0b805273f77f",
+        "timestamp" : "2026-12-16T11:21:11-03:00",
         "total" : 4,
         "offset" : 0,
         "parameter" : [{
@@ -33491,8 +33491,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:9c734bd1-a86d-427e-bcdc-c650ee07d79f",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:30c54353-b885-4299-ae6f-7a1446048436",
+        "timestamp" : "2026-12-16T11:21:11-03:00",
         "total" : 11,
         "offset" : 0,
         "parameter" : [{
@@ -33597,8 +33597,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:9c734bd1-a86d-427e-bcdc-c650ee07d79f",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:30c54353-b885-4299-ae6f-7a1446048436",
+        "timestamp" : "2026-12-16T11:21:11-03:00",
         "total" : 11,
         "offset" : 0,
         "parameter" : [{
@@ -33703,8 +33703,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3adf8af1-828d-460e-9391-b40dc3405329",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:c9b52b33-d890-43e7-b88d-1bcd72cf6013",
+        "timestamp" : "2026-12-16T11:21:11-03:00",
         "total" : 76,
         "offset" : 0,
         "parameter" : [{
@@ -34134,8 +34134,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:3adf8af1-828d-460e-9391-b40dc3405329",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:c9b52b33-d890-43e7-b88d-1bcd72cf6013",
+        "timestamp" : "2026-12-16T11:21:11-03:00",
         "total" : 76,
         "offset" : 0,
         "parameter" : [{
@@ -34565,8 +34565,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:084e6f0f-adbc-4d98-a33f-b8b444ebea11",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:2d528789-5589-456e-b513-99fd1d0a1fb3",
+        "timestamp" : "2026-12-16T11:21:11-03:00",
         "total" : 70,
         "offset" : 0,
         "parameter" : [{
@@ -34966,8 +34966,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:084e6f0f-adbc-4d98-a33f-b8b444ebea11",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:2d528789-5589-456e-b513-99fd1d0a1fb3",
+        "timestamp" : "2026-12-16T11:21:11-03:00",
         "total" : 70,
         "offset" : 0,
         "parameter" : [{
@@ -35370,8 +35370,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:76d9900b-eea2-4ec7-9341-0ce7b918e218",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:dcdff280-b1ad-4fe9-950e-333f99027d8a",
+        "timestamp" : "2026-12-16T11:21:11-03:00",
         "total" : 916,
         "offset" : 0,
         "parameter" : [{
@@ -39168,8 +39168,8 @@
       }],
       "immutable" : false,
       "expansion" : {
-        "identifier" : "urn:uuid:76d9900b-eea2-4ec7-9341-0ce7b918e218",
-        "timestamp" : "2026-12-14T10:34:29-03:00",
+        "identifier" : "urn:uuid:dcdff280-b1ad-4fe9-950e-333f99027d8a",
+        "timestamp" : "2026-12-16T11:21:11-03:00",
         "total" : 916,
         "offset" : 0,
         "parameter" : [{
